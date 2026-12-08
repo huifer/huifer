@@ -8,6 +8,14 @@ I am **HuiFer**. I am a **Java Developer**,  **Skilled in SpringFramework, Sprin
 - 🌱 I’m currently write spring-framework source code analysis
 - 💬 Ask me about Java Development
 
+---
+
+### Current projects
+
+- [**newtermradar.com**](https://newtermradar.com) — New Term Radar: watches emerging AI-tool names across public sources (GitHub, Hacker News, npm, arXiv…), scores corroboration and trend stage, and tracks search signals for each term.
+- [**webmcp.so**](https://webmcp.so) — testing toolkit for the WebMCP browser API: discover page tools, validate contracts, run read-only agent journeys, gate regressions in CI.
+- [**local-router**](https://github.com/huifer/local-router) — local AI gateway for coding agents: provider routing, protocol translation, console, and CLI.
+
 <p align="center">
   <img align="center" src="https://github.com/huifer/huifer/blob/master/developer.gif"/>
 <img align="center" src="https://github-profile-trophy.vercel.app/?username=huifer&MultipleLang,Star,Follower,Commit,Issue" style="max-width:100%;">
